@@ -35,7 +35,7 @@
         "description": "Access your school Teams.",
         "link": "https://studentportal.gts.devon.sch.uk/login/?app=teams",
         "hideOn": [
-            "chromeos"
+            "chromeos, macos"
         ]
     },
     {
@@ -75,12 +75,6 @@
         "link": "https://auth.sparx-learning.com/oauth2/auth?client_id=sparx-learning&hd=7d127acc-259d-4fd2-8d44-60885cc13c03&p=2&redirect_uri=https%3A%2F%2Fapi.sparx-learning.com%2Foauth2%2Fcallback%2Fsparx&response_type=code&scope=openid+profile+email&state=f2lqiDrXQQqU44aLrgNYI9n_qGT8P-SGRleA3RWZCgjWKlHmooHgMrQYH_V_Nibd0UwLq_VliyUReG-CfmlC3bMIPVDqdSMLSx3VsILmXWyq7dsp5TdYhuuF5WwY1ZbckOcZKDNiCnzTO6sbdDjilFDTB2ztZ1e-1DMExDyFmNYFOTycWS6LjeV0staDSxaVUvEvty9Y9DUXGIXWtJppit6PmkF3DGjVTUDrIldmsFqbMTWnRU-lF0GMwNOm8CdZfosYpwzOLS7xRFtY"
     },
     {
-        "name": "Portico",
-        "logo": "icons/portico.png",
-        "description": "Access your school documents stored on your N: Drive.",
-        "link": "https://portico.gts.devon.sch.uk/"
-    },
-    {
         "name": "This Is School",
         "logo": "icons/thisisschool.jpg",
         "description": "Login using your school email address and the separate password. If you don't have an account you'll need to create one using the 'Student Registration Code'.",
@@ -93,12 +87,6 @@
         "link": "https://app.senecalearning.com/courses"
     },
     {
-        "name": "Focus eLearning",
-        "logo": "icons/focus.png",
-        "description": "",
-        "link": "https://www.focuselearning.co.uk/u/39113/rrEaphwBpDqyfBttEizmujzugdqbsawed"
-    },
-    {
         "name": "Prep & Plate",
         "logo": "icons/prep-plate.webp",
         "description": "Hospitality & Catering L1/2 revision and resources.",
@@ -108,6 +96,24 @@
         "name": "PaperCut Web print",
         "logo": "icons/papercut.png",
         "description": "Print documents from your device.",
-        "link": "http://vm-w-print.gts.internal:9191"
+        "link": "https://papercut.gts.internal"
+    },
+    {
+        "name": "AutoCAD",
+        "logo": "icons/AutoCAD.webp",
+        "description": "AutoCAD on the Web. Type in your school email address to sign in.",
+        "link": "https://web.autocad.com/login",
+        "hideOn": [
+            ""
+        ]
+    },
+    {
+        "name": "Fusion 360",
+        "logo": "icons/Fusion360.webp",
+        "description": "Fusion 360 on the Web. Type in your school email address to sign in.",
+        "link": "https://fusion.online.autodesk.com/",
+        "hideOn": [
+            ""
+        ]
     }
 ]
